@@ -1,0 +1,4 @@
+- Create a Restore point. A pop-up shows while it's being created and confirms when it's done.
+- Windows only allows one Restore Point every 24 hours. If one already exists, the pop-up will say so.
+- Shortcut to the Windows tool itself.
+- A detection tool to glance at your last 10 restore points.

@@ -1,0 +1,8 @@
+- Shortcuts for each tab.
+- Select a pre-configured preset and apply for a quick setup.
+- Create your own preset and import/export here. Select your options across all tabs, then navigate back to the Home Page.
+- Link to this documentation.
+- Link to the GitHub repository.
+- Link to the log file (%TEMP% Folder) [C:\Users\InsertUserNameHere\AppData\Local\Temp]
+- Link to Documentation and GitHub Repo.
+- Set the zoom level for the app depending on your display and scaling size.
